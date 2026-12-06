@@ -1,11 +1,11 @@
 module github.com/ftl/tetra-cli
 
-go 1.25.4
+go 1.27
 
 // replace github.com/ftl/tetra-pei => ../tetra-pei
 
 require (
-	github.com/ftl/tetra-pei v1.4.4
+	github.com/ftl/tetra-pei v1.4.5
 	github.com/spf13/cobra v1.9.1
 )
 
